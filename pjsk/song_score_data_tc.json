@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-12-09T17:04:28+09:00",
-    "updatedAtTimestamp": 1796803468,
+    "updatedAt": "2026-12-10T00:02:13+09:00",
+    "updatedAtTimestamp": 1796828533,
     "message": "The key used here is the id in the musicDifficulties table. The corresponding musicId and musicDifficulty should be found there. The first number is the exclusive coverage, and the second number is the inclusive coverage. Notice that eighth ticks are always treated as strictly after the note time.",
     "data": {
         "1": {
@@ -84457,6 +84457,98 @@
                     0.1227683997299122
                 ],
                 "note_count": 640
+            }
+        },
+        "1024": {
+            "music_id": 205,
+            "music_difficulty": "expert",
+            "score_data": {
+                "base_score": 1.0395847195135932,
+                "base_score_auto": 0.7000000000000018,
+                "skill_score_solo": [
+                    [
+                        0.030285648732362037,
+                        0.0337271997246759
+                    ],
+                    [
+                        0.035107261672593766,
+                        0.0374245726740851
+                    ],
+                    [
+                        0.04341172421704715,
+                        0.04575197889182058
+                    ],
+                    [
+                        0.042354020878742696,
+                        0.04593323391074913
+                    ],
+                    [
+                        0.03891246988642882,
+                        0.04134449925433061
+                    ],
+                    [
+                        0.041330733050361355,
+                        0.04620626362280601
+                    ]
+                ],
+                "skill_score_auto": [
+                    [
+                        0.02119995411265343,
+                        0.023609039807273136
+                    ],
+                    [
+                        0.024331765515659045,
+                        0.025937822645405516
+                    ],
+                    [
+                        0.02979235975679705,
+                        0.031398416886543525
+                    ],
+                    [
+                        0.028507514052999873,
+                        0.030916599747619577
+                    ],
+                    [
+                        0.025696914075943548,
+                        0.02730297120569002
+                    ],
+                    [
+                        0.027142365492715363,
+                        0.03035447975220831
+                    ]
+                ],
+                "fever_skill_score": [
+                    [
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.042354020878742696,
+                        0.04593323391074913
+                    ],
+                    [
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0
+                    ]
+                ],
+                "fever_end": 85.625,
+                "fever_score": [
+                    0.11767580589652406,
+                    0.12365263278650909
+                ],
+                "note_count": 882
             }
         },
         "1025": {
