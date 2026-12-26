@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-12-21T17:03:03+09:00",
-    "updatedAtTimestamp": 1797840183,
+    "updatedAt": "2026-12-26T17:02:51+09:00",
+    "updatedAtTimestamp": 1798272171,
     "message": "The effective duration here comes from values submitted by users. It contains the number of seconds used in calculating event break time.",
     "data": {
         "1": 123,
@@ -744,6 +744,7 @@
         "824": 112,
         "825": 124,
         "826": 117,
+        "827": 140,
         "828": 124,
         "830": 128,
         "837": 107,
