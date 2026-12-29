@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-12-26T15:01:09+09:00",
-    "updatedAtTimestamp": 1798264869,
+    "updatedAt": "2026-12-29T15:01:05+09:00",
+    "updatedAtTimestamp": 1798524065,
     "message": "The duration values stated here refer to the playing time of the song file in the default vocal version.",
     "data": {
         "1": 123.2144217687075,
@@ -752,6 +752,7 @@
         "828": 125.02557823129251,
         "830": 129.3892921811491,
         "837": 107.07655328798187,
-        "841": 113.04446369958302
+        "841": 113.04446369958302,
+        "856": 112.06884353741496
     }
 }
