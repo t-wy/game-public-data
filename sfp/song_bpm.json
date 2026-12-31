@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-12-21T15:00:06+09:00",
-    "updatedAtTimestamp": 1797832806,
+    "updatedAt": "2026-12-31T15:00:05+09:00",
+    "updatedAtTimestamp": 1798696805,
     "message": "This file was automatically generated. If there is any issue, please edit or add an entry to https://github.com/t-wy/discord_bot_public/blob/main/sfp/song_chart_known_bpm.py instead of this file.",
     "data": [
         {
@@ -1138,6 +1138,14 @@
             "mode": "Auto",
             "bpm": [
                 { "bpm": 220, "time": 0.0, "beats": [ 4, 4 ], "forced": false }
+            ]
+        },
+        {
+            "id": 171,
+            "name": "いつかのキミへ",
+            "mode": "Auto",
+            "bpm": [
+                { "bpm": 142, "time": 0.0, "beats": [ 4, 4 ], "forced": false }
             ]
         },
         {
